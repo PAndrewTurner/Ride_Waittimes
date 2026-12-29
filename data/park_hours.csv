@@ -10307,3 +10307,7 @@ timestamp,park,park_name,date,open_time,close_time,early_entry_time,has_early_en
 2026-12-28 21:14:24,usf,Universal Studios Florida,2026-12-28,09:00,21:00,,False
 2026-12-28 21:14:24,ioa,Islands of Adventure,2026-12-28,09:00,22:00,08:00,True
 2026-12-28 21:14:24,vb,Volcano Bay,2026-12-28,,,,False
+2026-12-29 04:02:49,mk,Magic Kingdom,2026-12-28,08:00,23:00,,False
+2026-12-29 04:02:49,usf,Universal Studios Florida,2026-12-28,09:00,21:00,,False
+2026-12-29 04:02:49,ioa,Islands of Adventure,2026-12-28,09:00,22:00,08:00,True
+2026-12-29 04:02:49,vb,Volcano Bay,2026-12-28,,,,False
